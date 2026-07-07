@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px; /* Espacio superior idéntico al de la pestaña del navegador */
+}
+
+/* El contenedor plomo general */
+#contenedor {
+    width: 960px;
+    background-color: #dbdbdb; /* El color plomo exacto del fondo de la maqueta */
+    padding: 0 10px 10px 10px; /* Sin padding arriba para que el título toque el borde superior */
+}
+
+/* El encabezado blanco superior */
+.titulo-principal {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    margin-bottom: 10px; /* Crea la línea ploma horizontal perfecta entre bloques */
+}
+
+.titulo-principal h1 {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    color: #000000;
+}
+
+/* Fila inferior para las dos columnas */
+.contenido-cuadros {
+    display: flex;
+    height: 380px; /* Altura proporcional a la imagen */
+}
+
+/* Cuadro negro (Izquierda) */
+.zona-fotos {
+    flex: 1;
+    background-color: #111111;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 15px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Cuadro blanco (Derecha) */
+.sobre-mi {
+    flex: 1;
+    background-color: #ffffff;
+    color: #000000;
+    text-align: center;
+    padding-top: 15px;
+}
+
+.sobre-mi h2 {
+    font-size: 14px;
+    font-weight: bold;
+}

@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111111; /* Fondo de la página exterior */
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    padding-top: 20px;
+}
+
+/* 1. Contenedor Principal: Fluido al 95% del ancho, centrado y fondo negro */
+#contenedor-principal {
+    width: 95%;
+    margin: 0 auto;
+    background-color: #000000;
+    padding-bottom: 30px;
+}
+
+/* 2. Encabezado: Fondo gris oscuro (#252525) */
+header {
+    background-color: #252525;
+    padding: 15px 0;
+    text-align: center; /* Alinea el <nav> al centro */
+}
+
+/* 3. Enlaces del Nav */
+nav a {
+    display: inline-block;
+    color: #00ff00; /* Verde brillante */
+    background-color: transparent;
+    border: 2px solid #00ff00; /* Borde sólido de 2px verde */
+    border-radius: 0; /* Esquinas rectas inicialmente */
+    padding: 8px 16px;
+    margin: 0 8px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: all 0.5s ease; /* Transición global de 0.5 segundos */
+}
+
+/* 4. Efecto Hover */
+nav a:hover {
+    background-color: #00ff00; /* Fondo cambia a verde */
+    color: #000000; /* Texto cambia a negro */
+    /* Redondea esquinas superior-izquierda e inferior-derecha a 1em */
+    border-radius: 1em 0 1em 0; 
+}
+
+/* Contenedor del cuerpo para asegurar el flujo correcto */
+.cuerpo-central {
+    width: 100%;
+    padding: 20px;
+    font-size: 0; /* Remueve espacio fantasma entre elementos inline-block */
+}
+
+/* 5. Cuerpo Central: Dos columnas con display: inline-block */
+
+#graficos {
+    display: inline-block;
+    width: 70%; /* Ancho del 70% */
+    height: 450px;
+    background-color: #1a1a1a; /* Tono grisáceo oscuro para el panel */
+    vertical-align: top;
+    padding: 20px;
+}
+
+#graficos h2 {
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: normal;
+}
+
+#alertas {
+    display: inline-block;
+    width: 25%; /* Ancho del 25% */
+    height: 450px;
+    background-color: #150505; /* Fondo oscuro ligeramente rojizo para alertas */
+    border: 1px solid #551111; /* Borde sutil rojizo */
+    vertical-align: top;
+    margin-left: 5%; /* El 5% restante para completar el 100% total (70 + 25 + 5) */
+    padding: 20px;
+}
+
+#alertas h2 {
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: normal;
+}

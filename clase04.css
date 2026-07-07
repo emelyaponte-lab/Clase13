@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* El fondo gris oscuro ocupa absolutamente toda la pantalla de fondo */
+html, body {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #222222; /* Color oscuro exterior de fondo */
+    font-family: Arial, sans-serif;
+    padding: 25px 0; /* Espaciado arriba y abajo del bloque blanco */
+}
+
+/* El contenedor blanco del medio que se ajusta de forma fluida */
+#contenedor-principal {
+    width: 92%; /* Ocupa la gran mayoría del ancho de la pantalla */
+    max-width: 1200px; /* Evita que se estire al infinito en pantallas gigantes */
+    margin: 0 auto; /* Lo centra horizontalmente */
+    background-color: #ffffff; /* Fondo blanco de la maqueta */
+    padding: 25px 30px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.5); /* Sombra sutil exterior */
+}
+
+/* Encabezado fluido (Alineación horizontal perfecta) */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo img {
+    max-height: 110px; /* Tamaño exacto para la imagen del carrito */
+    width: auto;
+}
+
+/* Estilos de la lista de botones */
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+nav ul li a {
+    display: block;
+    padding: 6px 14px;
+    color: #ff6600; /* Letras naranjas */
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border: 2px solid #006699; /* Borde azul turquesa */
+    border-radius: 5px;
+    white-space: nowrap;
+}
+
+/* Contenedor flexible de las dos columnas de texto */
+.bloque-columnas {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 20px;
+    gap: 2%; /* Separación proporcional entre las dos cajas */
+}
+
+/* Estilo idéntico para los dos paneles azules */
+.columna-azul {
+    background-color: #1a5c7a; /* Color azul exacto de tu diseño */
+    color: #ffffff; /* Texto blanco interno */
+    padding: 20px;
+    border-radius: 6px;
+}
+
+/* Columna Izquierda - Ocupa el 64% */
+.columna-izquierda {
+    width: 64%;
+}
+
+.columna-izquierda h2 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    font-weight: normal;
+}
+
+.columna-izquierda p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+    text-align: justify; /* Las letras se acomodan al estirar la ventana con el mouse */
+}
+
+/* Columna Derecha - Ocupa el 34% y tiene texto centrado */
+.columna-derecha {
+    width: 34%;
+    text-align: center;
+}
+
+.columna-derecha h3 {
+    font-size: 15px;
+    font-weight: normal;
+    margin-bottom: 4px;
+}
+
+.columna-derecha h4 {
+    font-size: 14px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.columna-derecha p {
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center; /* Centrado estricto como se ve en la barra lateral */
+}
+
+/* Pie de página en la base del recuadro blanco */
+footer {
+    text-align: center;
+    padding-top: 15px;
+    margin-top: 15px;
+}
+
+footer p {
+    font-size: 12px;
+    color: #333333;
+}
